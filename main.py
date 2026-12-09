@@ -1,12 +1,12 @@
 import os
 
-LINE = '"Wait, I thought this meeting was about free food, not my performance review."'
+LINE = '"Wait, I thought this was the free pizza meeting, not the meeting where they fire me in front of everyone."'
 
 
 def write_entry(line: str) -> str:
     """Return the entry as one clean line."""
     # Collapse any extra whitespace so the line stays a single clean line.
-    # Free food was the hope; a performance review was the reality.
+    # Free pizza was the hope; getting fired in front of everyone was the reality.
     # Said out loud, regretted instantly, remembered forever.
     cleaned = " ".join(line.split())
     if not 1 <= len(cleaned) <= 140:
